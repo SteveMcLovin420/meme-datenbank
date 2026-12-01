@@ -1,6 +1,6 @@
 {
   "collected_on": "2026-12-01",
-  "purpose": "Proof of concept: existing finished memes, unchanged original image files",
+  "purpose": "Collection of 30 existing finished memes: original files and Wikimedia-provided smaller versions, documented per item",
   "items": [
     {
       "file": "open-access-meme.gif",
@@ -65,6 +65,2569 @@
       "changes": "None; original image bytes preserved, filename normalized",
       "visually_inspected": true,
       "source_sha1_matched": true
+    },
+    {
+      "file": "bad-bach.png",
+      "title": "Bad Bach.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bad_Bach.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Bad_Bach.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Dimboukas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Johann Sebastian Bach à la manière d'un \"meme\".",
+      "created_on": "2012-03-27",
+      "collected_on": "2026-12-01",
+      "bytes": 308335,
+      "sha1": "abd6897a1db30d9722608964dde25b9f8dd9ba5a",
+      "git_blob_sha": "d7cbf6e2daf525749d65e9e011204e91b8a16c95",
+      "source_sha1": "abd6897a1db30d9722608964dde25b9f8dd9ba5a",
+      "source_sha1_matched": true,
+      "changes": "Original bytes unchanged; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2012-03-27 02:27:34",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Bad Bach",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Impact (typeface)|Self-published work|Image macros|English-language memes",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Johann Sebastian Bach à la manière d'un \"meme\".",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2012-03-27",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "Derivative work of J.E. Rentsch's (?) painting of J.S. Bach, around 1715.<a rel=\"nofollow\" class=\"external autonumber\" href=\"http://www.bach-cantatas.com/Memo/B-06.htm\">[1]</a> The painting itself is public domain because of its old age.",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dimboukas\" title=\"User:Dimboukas\">Dimboukas</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "goethe-stieler-1828-meme.jpg",
+      "title": "Goethe (Stieler 1828)-Meme.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828)-Meme.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Goethe_%28Stieler_1828%29-Meme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Ursprungswerk: File:Goethe (Stieler 1828).jpg /Textzugabe von PantheraLeo1359531",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828)-Meme.jpg#Licensing",
+      "description": "Meme \"Oh my goodness.\" The allusion refers to \"Oh my goodness.\"",
+      "created_on": "2011-06-17 15:32:40",
+      "collected_on": "2026-12-01",
+      "bytes": 2535090,
+      "sha1": "8632aa437dc14028cdacf6b84de58efef706fa56",
+      "git_blob_sha": "f0f0bf9ea368686a45bd6a0286c613d0be982a4e",
+      "source_sha1": "8632aa437dc14028cdacf6b84de58efef706fa56",
+      "source_sha1_matched": true,
+      "changes": "Original bytes unchanged; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2020-02-26 11:52:03",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Goethe (Stieler 1828)-Meme",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "CC-Zero|Retouched pictures|Impact (typeface)|Public domain images of fonts|Self-published work|Image macros|CC0 files by PantheraLeo1359531|Memes by PantheraLeo1359531",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Meme \"Oh my goodness.\" The allusion refers to \"Oh my goodness.\"",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2011-06-17 15:32:40",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "Ursprungswerk: <a href=\"//commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg\" title=\"File:Goethe (Stieler 1828).jpg\">File:Goethe (Stieler 1828).jpg</a>/<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "Ursprungswerk: <a href=\"//commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg\" title=\"File:Goethe (Stieler 1828).jpg\">File:Goethe (Stieler 1828).jpg</a>/Textzugabe von <a href=\"//commons.wikimedia.org/wiki/User:PantheraLeo1359531\" title=\"User:PantheraLeo1359531\">PantheraLeo1359531</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "ingenuity-memes-03.jpg",
+      "title": "Ingenuity memes 03.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ingenuity_memes_03.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Ingenuity_memes_03.jpg/1280px-Ingenuity_memes_03.jpg",
+      "author": "NASA Mars/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Ingenuity_memes_03.jpg#Licensing",
+      "description": "Ingenuity Memes Ingenuity made history by proving power, controlled flight on Mars was possible -- traveling 85 times farther and five times higher than expected. The helicopter will conclude its operations, but continues to inspire future innovations. Celebrate defying the odds with Ingenuity by selecting a meme and using the #ThanksIngenuity hashtag on social media.",
+      "created_on": "2024-02-01",
+      "collected_on": "2026-12-01",
+      "bytes": 255159,
+      "sha1": "12e7a500b46002a11a023781e26fd719b1df7efb",
+      "git_blob_sha": "931618918885d81cdb103cc2751897e7eb1bc59e",
+      "source_sha1": "bbf70914213c857af2b7b5fac74cf202968789fe",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2024-02-16 14:28:39",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Ingenuity memes 03",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "PD NASA|Image macros|Mars 2020 briefings",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Ingenuity Memes\n<p>Ingenuity made history by proving power, controlled flight on Mars was possible -- traveling 85 times farther and five times higher than expected. The helicopter will conclude its operations, but continues to inspire future innovations.\n</p>\nCelebrate defying the odds with Ingenuity by selecting a meme and using the #ThanksIngenuity hashtag on social media.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2024-02-01",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://mars.nasa.gov/technology/helicopter/memes/\">https://mars.nasa.gov/technology/helicopter/memes/</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "NASA Mars/JPL-Caltech",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "ingenuity-memes-06.jpg",
+      "title": "Ingenuity memes 06.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ingenuity_memes_06.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ingenuity_memes_06.jpg/1280px-Ingenuity_memes_06.jpg",
+      "author": "NASA Mars/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Ingenuity_memes_06.jpg#Licensing",
+      "description": "Ingenuity Memes Ingenuity made history by proving power, controlled flight on Mars was possible -- traveling 85 times farther and five times higher than expected. The helicopter will conclude its operations, but continues to inspire future innovations. Celebrate defying the odds with Ingenuity by selecting a meme and using the #ThanksIngenuity hashtag on social media.",
+      "created_on": "2024-02-01",
+      "collected_on": "2026-12-01",
+      "bytes": 80390,
+      "sha1": "f90372c40ffd645f29ce9971fd09ead09f6a62af",
+      "git_blob_sha": "4215fbeb01cd66b58f38683e27f9f3a58169d8d9",
+      "source_sha1": "50e3da2a4f32573a7e848de8b1857e541180d7fb",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2024-02-16 14:28:42",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Ingenuity memes 06",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "PD NASA|Image macros|Mars 2020 briefings",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Ingenuity Memes\n<p>Ingenuity made history by proving power, controlled flight on Mars was possible -- traveling 85 times farther and five times higher than expected. The helicopter will conclude its operations, but continues to inspire future innovations.\n</p>\nCelebrate defying the odds with Ingenuity by selecting a meme and using the #ThanksIngenuity hashtag on social media.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2024-02-01",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://mars.nasa.gov/technology/helicopter/memes/\">https://mars.nasa.gov/technology/helicopter/memes/</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "NASA Mars/JPL-Caltech",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "ingenuity-memes-15.jpg",
+      "title": "Ingenuity memes 15.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ingenuity_memes_15.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ingenuity_memes_15.jpg/1280px-Ingenuity_memes_15.jpg",
+      "author": "NASA Mars/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Ingenuity_memes_15.jpg#Licensing",
+      "description": "Ingenuity Memes Ingenuity made history by proving power, controlled flight on Mars was possible -- traveling 85 times farther and five times higher than expected. The helicopter will conclude its operations, but continues to inspire future innovations. Celebrate defying the odds with Ingenuity by selecting a meme and using the #ThanksIngenuity hashtag on social media.",
+      "created_on": "2024-02-01",
+      "collected_on": "2026-12-01",
+      "bytes": 216863,
+      "sha1": "008983ccad63f754c98b2457aea866b98aee27a4",
+      "git_blob_sha": "fbe1cbc4749127dc2339d9416666dd226b3219de",
+      "source_sha1": "a704f8dd1cb629578438b56a0813f2a60ce2b07a",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2024-02-16 14:28:54",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Ingenuity memes 15",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "PD NASA|Image macros|Mars 2020 briefings",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Ingenuity Memes\n<p>Ingenuity made history by proving power, controlled flight on Mars was possible -- traveling 85 times farther and five times higher than expected. The helicopter will conclude its operations, but continues to inspire future innovations.\n</p>\nCelebrate defying the odds with Ingenuity by selecting a meme and using the #ThanksIngenuity hashtag on social media.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2024-02-01",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://mars.nasa.gov/technology/helicopter/memes/\">https://mars.nasa.gov/technology/helicopter/memes/</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "NASA Mars/JPL-Caltech",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "doge-homemade-meme.jpg",
+      "title": "Doge homemade meme.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Doge_homemade_meme.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Doge_homemade_meme.jpg/1280px-Doge_homemade_meme.jpg",
+      "author": "Euterpia",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "description": "“Doge” meme",
+      "created_on": "2014-03-01 12:13:23",
+      "collected_on": "2026-12-01",
+      "bytes": 307641,
+      "sha1": "6f7f25339831332c3a5f206f88c32c2e397babe8",
+      "git_blob_sha": "98bdc4791265ab8063a516fb8316c18618ed6d96",
+      "source_sha1": "d7b61b86f56b15061a3da03f3f918c168abfc010",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2014-03-01 10:41:01",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Doge homemade meme",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "CC-Zero|Doge|DYK images|Self-published work|Derivative versions|Internet memes about Wikipedia|Photographs with Comic Sans legend",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "“Doge” meme",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2014-03-01 12:13:23",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "This file was derived from:  <a href=\"//commons.wikimedia.org/wiki/File:Shiba_inu_taiki.jpg\" title=\"File:Shiba inu taiki.jpg\">Shiba inu taiki.jpg</a><br>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Euterpia\" title=\"User:Euterpia\">Euterpia</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Zero, Public Domain Dedication",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "edwin-hubble-image-meme.jpg",
+      "title": "Edwin Hubble image meme.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edwin_Hubble_image_meme.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Edwin_Hubble_image_meme.jpg/330px-Edwin_Hubble_image_meme.jpg",
+      "author": "Yarrowfes21",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "This is a meme version of the original file on wikipedia. The words in both top and bottom are my doing",
+      "created_on": "2022-09-28",
+      "collected_on": "2026-12-01",
+      "bytes": 37830,
+      "sha1": "59ac21da84a382cd2c9fbbcc725847ba31870a70",
+      "git_blob_sha": "46055f0c638a4a5de693ec659994c1c3949aedce",
+      "source_sha1": "04307bf2c3d8a4b23f08c5662818abb1fe6d7192",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2022-09-28 19:56:30",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Edwin Hubble image meme",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Self-published work|Internet memes about Wikipedia",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "This is a meme version of the original file on wikipedia. The words in both top and bottom are my doing",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2022-09-28",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Yarrowfes21&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Yarrowfes21 (page does not exist)\">Yarrowfes21</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "example-of-modern-internet-meme.jpg",
+      "title": "Example of modern internet meme.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Example_of_modern_internet_meme.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Example_of_modern_internet_meme.jpg/330px-Example_of_modern_internet_meme.jpg",
+      "author": "derivative work Zsinytwiki File:Wikipe-tanCrazy.gif : SunnyChow , Wikimedia Foundation",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Example of modern internet meme. Memes sometimes make fun of everyday problems",
+      "created_on": "2020-08-14",
+      "collected_on": "2026-12-01",
+      "bytes": 28196,
+      "sha1": "2549c13c5b921f557400d9ddbfdb3dcfd2a9f2ae",
+      "git_blob_sha": "e92dab9eebfc2f17448854946cdbd07e3bb45088",
+      "source_sha1": "6b303a9718600a62b6a36c475eed1bf5e6d5a71d",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2020-08-14 16:59:52",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Example of modern internet meme",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Images with inappropriate JPEG compression|Images which should be in PNG format|Self-published work|Derivative versions|Trademarks and logos of Wikimedia|Internet memes about Wikipedia|Wikipe-tan with Wikipedia logo|Wikipe-tan holding jigsaw puzzles|Wikipe-tan with English text|Internet memes featuring Wikipe-tan",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Example of modern internet meme. Memes sometimes make fun of everyday problems",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2020-08-14",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "This file was derived from:  <a href=\"//commons.wikimedia.org/wiki/File:Wikipe-tanCrazy.gif\" title=\"File:Wikipe-tanCrazy.gif\">Wikipe-tanCrazy.gif</a><br>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<ul><li>derivative work <a href=\"//commons.wikimedia.org/wiki/User:Zsinytwiki\" class=\"mw-redirect\" title=\"User:Zsinytwiki\">Zsinytwiki</a></li>\n<li><a href=\"//commons.wikimedia.org/wiki/File:Wikipe-tanCrazy.gif\" title=\"File:Wikipe-tanCrazy.gif\">File:Wikipe-tanCrazy.gif</a>: <a rel=\"nofollow\" class=\"external text\" href=\"http://zh.uncyclopedia.info/wiki/%E7%94%A8%E6%88%B6:SunnyChow\">SunnyChow</a>, Wikimedia Foundation</li></ul>",
+          "source": "commons-desc-page"
+        },
+        "Permission": {
+          "value": "<b>™ Wikimedia Foundation, Inc.</b><br>\nThis file is (or includes) one or more of the official logos or designs used by the <a href=\"//commons.wikimedia.org/wiki/Wikimedia_Foundation\" title=\"Wikimedia Foundation\">Wikimedia Foundation</a> or by one of its <a href=\"//commons.wikimedia.org/wiki/Wikimedia_project\" title=\"Wikimedia project\">projects</a>.<i> Use of the Wikimedia logos and trademarks is subject to the Wikimedia <b><a href=\"https://foundation.wikimedia.org/wiki/Trademark_policy\" class=\"extiw\" title=\"wikimedia:Trademark policy\">trademark policy</a></b> and <b><a href=\"https://foundation.wikimedia.org/wiki/Wikimedia_visual_identity_guidelines\" class=\"extiw\" title=\"wikimedia:Wikimedia visual identity guidelines\">visual identity guidelines</a></b>, and may require permission.</i>",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "trademarked",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "gentleman-meme.jpg",
+      "title": "Gentleman meme.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gentleman_meme.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Gentleman_meme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Bain News Service, publisher",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Gentleman_meme.jpg#Licensing",
+      "description": "Gentleman meme made from File:Oscar Hammerstein I and Cleofonte Campanini.jpg",
+      "created_on": "2018-12-13",
+      "collected_on": "2026-12-01",
+      "bytes": 39047,
+      "sha1": "6ccbe7f2be2817d12046e5a5203cd63e4173f824",
+      "git_blob_sha": "e51a356bc00008587f549dcb0261dc4a2f0af9b1",
+      "source_sha1": "6ccbe7f2be2817d12046e5a5203cd63e4173f824",
+      "source_sha1_matched": true,
+      "changes": "Original bytes unchanged; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2018-12-13 22:26:37",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Gentleman meme",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "PD-Bain|Library of Congress-no known copyright restrictions|Internet memes about Wikipedia",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Gentleman meme made from <a href=\"//commons.wikimedia.org/wiki/File:Oscar_Hammerstein_I_and_Cleofonte_Campanini.jpg\" title=\"File:Oscar Hammerstein I and Cleofonte Campanini.jpg\">File:Oscar Hammerstein I and Cleofonte Campanini.jpg</a>",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2018-12-13",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span> (derived from <a href=\"//commons.wikimedia.org/wiki/File:Oscar_Hammerstein_I_and_Cleofonte_Campanini.jpg\" title=\"File:Oscar Hammerstein I and Cleofonte Campanini.jpg\">Oscar Hammerstein I and Cleofonte Campanini.jpg</a>: <span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Oscar_Hammerstein_I_and_Cleofonte_Campanini.jpg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Oscar_Hammerstein_I_and_Cleofonte_Campanini.jpg/40px-Oscar_Hammerstein_I_and_Cleofonte_Campanini.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"15\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Oscar_Hammerstein_I_and_Cleofonte_Campanini.jpg/60px-Oscar_Hammerstein_I_and_Cleofonte_Campanini.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"5290\" data-file-height=\"3338\"></a></span>)",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "Bain News Service, publisher",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "oh-so-you-like-wikipedia-name-every-article.png",
+      "title": "Oh, so you like Wikipedia? Name every article.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oh,_so_you_like_Wikipedia%3F_Name_every_article.png",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Oh%2C_so_you_like_Wikipedia%3F_Name_every_article.png/1280px-Oh%2C_so_you_like_Wikipedia%3F_Name_every_article.png",
+      "author": "AuroraANovaUma ^-^",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "description": "Got bored, decided to make this. Wikipetan challenges you to name every article on Wikipedia. And yes, I know this is a dead meme. I believe this image can be used to educate people about meme culture. Made in GIMP.",
+      "created_on": "2024",
+      "collected_on": "2026-12-01",
+      "bytes": 623300,
+      "sha1": "9110179dd711a0617ba7a4707f46f9d5f15ebe1c",
+      "git_blob_sha": "341f9f33c78089077d8dde9012d745c860d9ffd6",
+      "source_sha1": "a1d273b00321c502f265fc21e199c4743567b965",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2024-09-20 21:02:13",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Oh, so you like Wikipedia? Name every article",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Self-published work|Internet memes about Wikipedia|Characters with guns|Wikipe-tan with English text|Internet memes featuring Wikipe-tan",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Got bored, decided to make this. Wikipetan challenges you to name every article on Wikipedia. And yes, I know this is a dead meme. I believe this image can be used to educate people about meme culture. Made in GIMP.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2024",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:AuroraANovaUma\" title=\"User:AuroraANovaUma\">AuroraANovaUma ^-^</a>",
+          "source": "commons-desc-page"
+        },
+        "Permission": {
+          "value": "<table style=\"margin: 0.5em auto; width:100%; border:2px solid #e1e1e1; background-color:#f9f9f9; padding: 5px; clear: both;\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Red_copyright.svg/120px-Red_copyright.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Red_copyright.svg/250px-Red_copyright.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"197\" data-file-height=\"197\"></span></span><br><span typeof=\"mw:File\"><span title=\"Creative Commons\"><img alt=\"Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cc.logo.circle.svg/40px-Cc.logo.circle.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cc.logo.circle.svg/60px-Cc.logo.circle.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span><span typeof=\"mw:File\"><span title=\"GNU licenses\"><img alt=\"GNU licenses\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Heckert_GNU_white.svg/40px-Heckert_GNU_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"23\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Heckert_GNU_white.svg/60px-Heckert_GNU_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"535\" data-file-height=\"523\"></span></span><span typeof=\"mw:File\"><span title=\"BSD licenses\"><img alt=\"BSD licenses\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Daemon-phk.svg/40px-Daemon-phk.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"26\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Daemon-phk.svg/60px-Daemon-phk.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"558\"></span></span><span typeof=\"mw:File\"><span title=\"Apache\"><img alt=\"Apache\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Apache_Feather_Logo.svg/20px-Apache_Feather_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"16\" height=\"28\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Apache_Feather_Logo.svg/40px-Apache_Feather_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"905\"></span></span><span typeof=\"mw:File\"><span title=\"MIT\"><img alt=\"MIT\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/MIT_logo_2003-2023.svg/40px-MIT_logo_2003-2023.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"12\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/MIT_logo_2003-2023.svg/60px-MIT_logo_2003-2023.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"321\" data-file-height=\"166\"></span></span><span typeof=\"mw:File\"><span title=\"FAL\"><img alt=\"FAL\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Licence_Art_Libre.svg/40px-Licence_Art_Libre.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"32\" height=\"11\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Licence_Art_Libre.svg/120px-Licence_Art_Libre.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"367\" data-file-height=\"130\"></span></span>\n</td>\n<td><big><big><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/All_rights_reserved_logo.svg/40px-All_rights_reserved_logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"32\" height=\"32\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/All_rights_reserved_logo.svg/120px-All_rights_reserved_logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <b>Aurora \"AuroraANovaUma\" Romes. Some rights reserved.</b></big></big>\n<p>This is a <b>copyrighted</b> work of <a href=\"//commons.wikimedia.org/wiki/User:AuroraANovaUma\" title=\"User:AuroraANovaUma\">AuroraANovaUma</a>, who has released this file <b>under a free license that requires attribution.</b> This applies worldwide.\n</p><p>Reasons why this file was licensed this way may include:\n</p>\n<ul><li>This file is derived from or features one or more <b>copylefted</b> files; files that <b>require</b> edits of them be released under the same or compatible license as the original, <b>or;</b></li>\n<li>This file is a video that she worked hard on</li></ul>\n<p>While most files uploaded to Commons by <a href=\"//commons.wikimedia.org/wiki/User:AuroraANovaUma\" title=\"User:AuroraANovaUma\">Aurora</a> are in the public domain, <b>not all are.</b> Please check any licensing details before determining their copyright status.\n</p><p>Please refrain from drastically overwriting <a href=\"//commons.wikimedia.org/wiki/User:AuroraANovaUma\" title=\"User:AuroraANovaUma\">Aurora</a>'s files in Commons. If you have an edit to one of her files that you would like to make, please upload it as an entirely new file instead of overwriting them.\n</p><p><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/40px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/60px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"48\" data-file-height=\"48\"></span></span><small><i>This does not apply to all works created by this user. The existence of any creation of hers does not imply that it is in the public domain or even that it's freely licensed. Please refrain from uploading any works owned by Aurora that she has not uploaded to Commons as they may be protected by copyright and/or have non-free media present in a way that doesn't qualify as \"De minimis\". Additionally, an actual copyright tag is required as this is not a valid license.</i></small>\n</p>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/120px-Flag_of_Brazil.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"45\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/250px-Flag_of_Brazil.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1000\" data-file-height=\"700\"></span><figcaption></figcaption></figure>\n</td></tr>\n<tr>\n<td>\n</td></tr></tbody></table>",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "halal-meme-en-.png",
+      "title": "Halal meme (en).png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Halal_meme_(en).png",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Halal_meme_%28en%29.png/330px-Halal_meme_%28en%29.png",
+      "author": "Fazoffic",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Halal meme or \"muslim meme\" about wikipedia (no just entertaiment)",
+      "created_on": "2022-12-24",
+      "collected_on": "2026-12-01",
+      "bytes": 61544,
+      "sha1": "affd529606bb15728a30bb128581c57c59b3d74a",
+      "git_blob_sha": "16cb7da96baf7413b3534e329f6481c0a0a065ff",
+      "source_sha1": "244705dc0fdc907a40b3d7e13876e68c39ff7001",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2022-12-01 07:29:45",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Halal meme (en)",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Memes and image macros|Self-published work|Memes about Wikimedia projects|Muslim memes",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Halal meme or \"muslim meme\" about wikipedia (no just entertaiment)",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2022-12-24",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Fazoffic\" title=\"User:Fazoffic\">Fazoffic</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "jimbobear.png",
+      "title": "Jimbobear.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jimbobear.png",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jimbobear.png/330px-Jimbobear.png",
+      "author": "Messedrocker , Jonik , Brad Patrick , Msikma",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "description": "A juxtaposition of Jimmy Wales's head on a teddy bear's body. This image was created in homage of a certain comment made by Wales on the WikiEN-l mailing list. I ( User:Messedrocker ) has the original PSD file if you need it. Trivia: Since Jimbo's ears weren't cropped out, this bear literally has four ears.",
+      "created_on": "WM2006 0060",
+      "collected_on": "2026-12-01",
+      "bytes": 213433,
+      "sha1": "495dc700aefc4d09cae5b7bf0ea12ba5762cabaf",
+      "git_blob_sha": "969e9aece52f288e2e1da32ca898246f3b6cc11c",
+      "source_sha1": "4683066e7708171386f1da776564c31d7fc301a4",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2006-12-15 15:50:54",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Jimbobear",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Modified images of Jimmy Wales|Memes about Wikimedia projects|Photographs with Comic Sans legend",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "A juxtaposition of Jimmy Wales's head on a teddy bear's body. This image was created in homage of a certain comment made by Wales on the WikiEN-l mailing list. I (<a href=\"//commons.wikimedia.org/wiki/User:Messedrocker\" class=\"mw-redirect\" title=\"User:Messedrocker\">User:Messedrocker</a>) has the original PSD file if you need it. Trivia: Since Jimbo's ears weren't cropped out, this bear literally has four ears.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "WM2006 0060",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<ul><li>Teddy Bear: <a href=\"//commons.wikimedia.org/wiki/File:Nalle_-_a_small_brown_teddy_bear.jpg\" title=\"File:Nalle - a small brown teddy bear.jpg\">Image:Nalle - a small brown teddy bear.jpg</a> - Copyright <a href=\"//commons.wikimedia.org/wiki/User:Jonik\" title=\"User:Jonik\">User:Jonik</a>, licensed under the Creative Commons Attribution ShareAlike 2.0 License.</li>\n<li>Jimmy Wales's head: <a href=\"//commons.wikimedia.org/wiki/File:WM2006_0060.jpg\" class=\"mw-redirect\" title=\"File:WM2006 0060.jpg\">Image:WM2006 0060.jpg</a> - Copyright <a href=\"//commons.wikimedia.org/wiki/User:BradPatrick\" title=\"User:BradPatrick\">Brad Patrick</a> and <a href=\"//commons.wikimedia.org/w/index.php?title=User:Msikma&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Msikma (page does not exist)\">User:Msikma</a>, licensed under the Creative Commons Attribution ShareAlike 2.5 License.</li></ul>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Messedrocker\" class=\"mw-redirect\" title=\"User:Messedrocker\">Messedrocker</a>, <a href=\"//commons.wikimedia.org/wiki/User:Jonik\" title=\"User:Jonik\">Jonik</a>, <a href=\"//commons.wikimedia.org/wiki/User:BradPatrick\" title=\"User:BradPatrick\">Brad Patrick</a>, <a href=\"//commons.wikimedia.org/w/index.php?title=User:Msikma&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Msikma (page does not exist)\">Msikma</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 2.5",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 2.5",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/2.5",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-2.5",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "keep-calm-and-click-edit-cropped-red.png",
+      "title": "Keep-calm-and-click-edit-cropped-red.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Keep-calm-and-click-edit-cropped-red.png",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Keep-calm-and-click-edit-cropped-red.png/330px-Keep-calm-and-click-edit-cropped-red.png",
+      "author": "Guillaume Paumier, UK Government, User:Mushii",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "\"Keep Calm and Click [edit]\" - Est une image expliquant aux utilisateurs ce qu'ils doivent faire s'ils voient des erreurs sur les projets Wikimedia. Ceci est basé sur les affiches britanniques Keep Calm and Carry On . Celle ci est une version rouge de l'original.",
+      "created_on": "2020-09-05",
+      "collected_on": "2026-12-01",
+      "bytes": 28174,
+      "sha1": "b06e76730359b54be637c78acca704c877be2703",
+      "git_blob_sha": "26573d8f9b634f898416bfce3d448c0f99f64b61",
+      "source_sha1": "19ba01973898d551502b98d5faaa8f899f151544",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2020-09-05 23:22:36",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Keep-calm-and-click-edit-cropped-red",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Derivative works of \"keep calm and carry on\"|Memes about Wikimedia projects",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "\"Keep Calm and Click [edit]\" - Est une image expliquant aux utilisateurs ce qu'ils doivent faire s'ils voient des erreurs sur les projets Wikimedia. Ceci est basé sur les affiches britanniques <a href=\"//commons.wikimedia.org/w/index.php?title=Keep_Calm_and_Carry_On&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"Keep Calm and Carry On (page does not exist)\">Keep Calm and Carry On</a>. Celle ci est une version rouge de l'original.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2020-09-05",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/File:Keep-calm-and-click-edit-cropped.png\" title=\"File:Keep-calm-and-click-edit-cropped.png\">File:Keep-calm-and-click-edit-cropped.png</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "Guillaume Paumier, UK Government, User:Mushii",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "lol-zombie.jpg",
+      "title": "Lol-Zombie.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lol-Zombie.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Lol-Zombie.jpg/1280px-Lol-Zombie.jpg",
+      "author": "Toronto zombie walk 2010.jpg : Gregory White from Toronto, Canada derivative work: User:Gleiberg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "description": "Zombie for exciting wp discussions",
+      "created_on": "2011-04-09 07:36",
+      "collected_on": "2026-12-01",
+      "bytes": 286532,
+      "sha1": "138394359e6a3920f9980edd885527bcfda11785",
+      "git_blob_sha": "bae127055d6fe29949232a3bddd413654cde173f",
+      "source_sha1": "245dd586522224fd2eb8f44ca3394fb2a198c829",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2011-04-09 07:59:59",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Lol-Zombie",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Retouched pictures|Self-published work|Uploaded with derivativeFX|Memes about Wikimedia projects|Zombie costumes|2010 Toronto Zombie Walk",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Zombie for exciting wp discussions",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2011-04-09 07:36",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Toronto_zomibie_walk_2010.jpg\" class=\"mw-redirect\" title=\"File:Toronto zomibie walk 2010.jpg\">Toronto zombie walk 2010.jpg</a></li></ul>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Toronto_zomibie_walk_2010.jpg\" class=\"mw-redirect\" title=\"File:Toronto zomibie walk 2010.jpg\">Toronto zombie walk 2010.jpg</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/67558434@N00\">Gregory White</a> from Toronto, Canada</li>\n<li>derivative work: <a href=\"https://de.wikipedia.org/wiki/Benutzer:Gleiberg\" class=\"extiw\" title=\"de:Benutzer:Gleiberg\">User:Gleiberg</a></li></ul>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY 2.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution 2.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by/2.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-2.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "lolcat3.jpg",
+      "title": "Lolcat3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lolcat3.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Lolcat3.jpg/1280px-Lolcat3.jpg",
+      "author": "Scratchinghead",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "My cat trying to chase a rubber band on the key board. Article:Mitochondria",
+      "created_on": "2022-03-27",
+      "collected_on": "2026-12-01",
+      "bytes": 223733,
+      "sha1": "df3e5a8dfbcbc3e9c3af3313437e1d190808fd99",
+      "git_blob_sha": "9f7623182972b1defaaa8023de01aaac7a6e8662",
+      "source_sha1": "7665be7fc436f81c0bd6c1dcc6ab8ed09cc0bd8c",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2022-03-27 10:12:12",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Lolcat3",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "User page images|Self-published work|Memes about Wikimedia projects",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "My cat trying to chase a rubber band on the key board. Article:Mitochondria",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2022-03-27",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Scratchinghead\" title=\"User:Scratchinghead\">Scratchinghead</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "loljimbo.jpg",
+      "title": "Loljimbo.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Loljimbo.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Loljimbo.jpg/330px-Loljimbo.jpg",
+      "author": "pfctdayelise",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "description": "A loljimbo is the natural progression of Wikimedia-themed lolcats .",
+      "created_on": "2006-04-09 13:46",
+      "collected_on": "2026-12-01",
+      "bytes": 21946,
+      "sha1": "f0865a24574df6d78567750cb33d8fe76fde732a",
+      "git_blob_sha": "779cd2eb885d0c4bc1478fe08eb93e53af76e40c",
+      "source_sha1": "9f05189b213b7f704c2833a908117fabd3b6ba29",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2008-05-21 22:26:55",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Loljimbo",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "United Daily News|Taken with Nikon Coolpix 2200|Personality rights warning|People with newspapers|Modified images of Jimmy Wales|Memes about Wikimedia projects|Newspaper headlines",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "A loljimbo is the natural progression of Wikimedia-themed <a href=\"//commons.wikimedia.org/wiki/Category:Lolcats\" title=\"Category:Lolcats\">lolcats</a>.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2006-04-09 13:46",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/File:Jimbo_with_Taiwan_newspaper.JPG\" class=\"mw-redirect\" title=\"File:Jimbo with Taiwan newspaper.JPG\">Image:Jimbo with Taiwan newspaper.JPG</a> by <a href=\"//commons.wikimedia.org/wiki/User:KasugaHuang\" title=\"User:KasugaHuang\">User:KasugaHuang</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Pfctdayelise\" title=\"User:Pfctdayelise\">pfctdayelise</a>",
+          "source": "commons-desc-page"
+        },
+        "Permission": {
+          "value": "Source image is licensed under CC-BY-SA-2.5",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 2.5",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 2.5",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/2.5",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "personality",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-2.5",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "wikipedia-image-meme.jpg",
+      "title": "Wikipedia Image Meme.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wikipedia_Image_Meme.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Wikipedia_Image_Meme.jpg/330px-Wikipedia_Image_Meme.jpg",
+      "author": "TootsieRollsAddict",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "A demotivational poster meant to satirize Wikipedia's \"No original research\" policy.",
+      "created_on": "2021-09-17",
+      "collected_on": "2026-12-01",
+      "bytes": 24581,
+      "sha1": "9c978059a5ee3c2216940e56611bb2a3a07b660e",
+      "git_blob_sha": "49fc8dd9b8c1f5917ee3c069e1ad55cff43adb2f",
+      "source_sha1": "1a9b01864eb50b34c39904f4de623e50847f1a07",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2021-09-17 04:32:40",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Wikipedia Image Meme",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Self-published work|Memes about Wikimedia projects|English-language memes",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "A demotivational poster meant to satirize Wikipedia's \"No original research\" policy.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2021-09-17",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:TootsieRollsAddict\" title=\"User:TootsieRollsAddict\">TootsieRollsAddict</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "captioned-cat-image.jpg",
+      "title": "Captioned Cat Image.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Captioned_Cat_Image.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Captioned_Cat_Image.jpg/1280px-Captioned_Cat_Image.jpg",
+      "author": "Miscellaneous contributor",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "description": "Captioned image of an orange tabby cat laying on its back, arms extended beyond its head. The caption reads, \"Gravity Pulls Harder On Cats.\"",
+      "created_on": "2014",
+      "collected_on": "2026-12-01",
+      "bytes": 330619,
+      "sha1": "6a91e147c3aada626ba73a24782c42e90e667636",
+      "git_blob_sha": "344c46c2ddddf992bfc628c76d89685bf226679a",
+      "source_sha1": "8cac79baf1a48428c0e5d1d92e873a55af846e49",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2021-06-02 06:47:53",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Captioned Cat Image",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "CC-Zero|Self-published work|Supine cats|Tuxedo patterned red tabby and white cats|Image macros with animals",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Captioned image of an orange tabby cat laying on its back, arms extended beyond its head. The caption reads, \"Gravity Pulls Harder On Cats.\"",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2014",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Miscellaneous_contributor\" title=\"User:Miscellaneous contributor\">Miscellaneous contributor</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Zero, Public Domain Dedication",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "dog-meme.jpg",
+      "title": "Dog meme.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dog_meme.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Dog_meme.jpg/330px-Dog_meme.jpg",
+      "author": "Liannadavis , Modified by DigiMedCult",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "A meme referencing a cartoon by Peter Steiner 1993 about Internet anonymity. Edited from original picture.",
+      "created_on": "2019-03-14",
+      "collected_on": "2026-12-01",
+      "bytes": 29157,
+      "sha1": "40490e709252f211af011141dd34d1d527f80f23",
+      "git_blob_sha": "552a8a5a4abf0114bfa2f3219c06ce6f688f89b1",
+      "source_sha1": "5423e00526c0d235f36893ca3a675473065ee8c9",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2019-03-14 17:44:27",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Dog meme",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Self-published work|On the Internet, nobody knows you're a dog|Image macros with animals|Image macros about Wikipedia",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "A meme referencing a cartoon by Peter Steiner 1993 about Internet anonymity. Edited from original picture.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2019-03-14",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/File:Nobody_knows_you_are_a_dog.jpg\" title=\"File:Nobody knows you are a dog.jpg\">File:Nobody_knows_you_are_a_dog.jpg</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Liannadavis\" title=\"User:Liannadavis\">Liannadavis</a>, Modified by <a href=\"//commons.wikimedia.org/w/index.php?title=User:DigiMedCult&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:DigiMedCult (page does not exist)\">DigiMedCult</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "heres-a-bunny-with-waffle.png",
+      "title": "Heres a bunny with waffle.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heres_a_bunny_with_waffle.png",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Heres_a_bunny_with_waffle.png/330px-Heres_a_bunny_with_waffle.png",
+      "author": "File:Oolong the Rabbit's last performance (2003).jpg : Hironori Akutagawa derivative work: Yuval Y § Chat §",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "description": "I have no idea what you're talking about, so here's a bunny with a waffle on its head... Makes me wonder if Oolong the rabbit is the rabbit with the pancake...",
+      "created_on": "2009-05-11",
+      "collected_on": "2026-12-01",
+      "bytes": 181709,
+      "sha1": "17f29bf455667d8bc9968a9568b3296841552a7e",
+      "git_blob_sha": "2b4b514eddefdfb60236d308762b2279bf8c7e33",
+      "source_sha1": "e80a0cb83a68b197e94c25ebc8c9e622f93cec82",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2009-05-11 17:52:42",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Heres a bunny with waffle",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "GFDL|Retouched pictures|Pet rabbits|License migration completed|Uploaded with derivativeFX|Cylindrical waffles|Image macros with animals",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "I have no idea what you're talking about, so here's a bunny with a waffle on its head... Makes me wonder if <a href=\"https://en.wikipedia.org/wiki/Oolong_(rabbit)\" class=\"extiw\" title=\"en:Oolong (rabbit)\">Oolong the rabbit</a> is the rabbit with the pancake...",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2009-05-11",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/File:Oolong_the_Rabbit%27s_last_performance_(2003).jpg\" title=\"File:Oolong the Rabbit's last performance (2003).jpg\">File:Oolong the Rabbit's last performance (2003).jpg</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Oolong_the_Rabbit%27s_last_performance_(2003).jpg\" title=\"File:Oolong the Rabbit's last performance (2003).jpg\">File:Oolong the Rabbit's last performance (2003).jpg</a>: Hironori Akutagawa</li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Yuval_Y\" class=\"mw-redirect\" title=\"User:Yuval Y\"><span style=\"color: #006600; font-weight: bold;\">Yuval Y</span></a> § <a href=\"//commons.wikimedia.org/wiki/User_talk:Yuval_Y\" class=\"mw-redirect\" title=\"User talk:Yuval Y\"><span style=\"color: #006600; font-weight: bold;\">Chat</span></a> §</li></ul>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "in-soviet-russia-image-macro-example.jpg",
+      "title": "In Soviet Russia image macro example.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:In_Soviet_Russia_image_macro_example.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/In_Soviet_Russia_image_macro_example.jpg/330px-In_Soviet_Russia_image_macro_example.jpg",
+      "author": "Rodhullandemu , caption by Alexis Jazz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Russian reversal example, also known as \"In Soviet Russia..\". In most countries people can ride animals if they want to. So what about Soviet Russia?",
+      "created_on": "1990-05-21",
+      "collected_on": "2026-12-01",
+      "bytes": 34730,
+      "sha1": "1570c3000e8de1c0361f3897785374fda52b9966",
+      "git_blob_sha": "696e0bf452e884761d9497b71601cbb0824a363d",
+      "source_sha1": "815c36e7bc0e60c686f55e709c4b790565f2a3b7",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2018-08-29 03:01:55",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "In Soviet Russia image macro example",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Goats in art|In Soviet Russia|Derivative versions|Files uploaded by Alexis Jazz|Files with coordinates missing SDC location of creation (51° N, 3° W)|Image macros with animals",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "GPSLatitude": {
+          "value": "51.382500",
+          "source": "commons-desc-page"
+        },
+        "GPSLongitude": {
+          "value": "-2.361800",
+          "source": "commons-desc-page"
+        },
+        "GPSMapDatum": {
+          "value": "WGS-84",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "<a href=\"https://en.wikipedia.org/wiki/Russian_reversal\" class=\"extiw\" title=\"w:Russian reversal\">Russian reversal</a> example, also known as \"In Soviet Russia..\". In most countries people can ride animals if they want to. So what about Soviet Russia?",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "1990-05-21",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "This file was derived from:  <a href=\"//commons.wikimedia.org/wiki/File:Goat_in_a_car.jpg\" title=\"File:Goat in a car.jpg\">Goat in a car.jpg</a><br>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rodhullandemu\" title=\"User:Rodhullandemu\">Rodhullandemu</a>, caption by <a href=\"//commons.wikimedia.org/wiki/User:Alexis_Jazz\" title=\"User:Alexis Jazz\">Alexis Jazz</a>",
+          "source": "commons-desc-page"
+        },
+        "Permission": {
+          "value": "<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/3.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/3.0/deed.en\">Attribution-Share Alike 3.0 Unported</a> license.</div><div class=\"rlicense-attr\" style=\"font-weight: bold;\">Attribution: <div style=\"display:inline;font-size:larger;\" class=\"licensetpl_attr\"><a href=\"//commons.wikimedia.org/wiki/User:Rodhullandemu\" title=\"User:Rodhullandemu\">Rodhullandemu</a></div></div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/3.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 3.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 3.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Attribution": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rodhullandemu\" title=\"User:Rodhullandemu\">Rodhullandemu</a>",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "lol-bouquetin.jpg",
+      "title": "LOL-bouquetin.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:LOL-bouquetin.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/LOL-bouquetin.jpg/330px-LOL-bouquetin.jpg",
+      "author": "Rama",
+      "license": "CC BY-SA 2.0 fr",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+      "description": "Alpine Ibex",
+      "created_on": "Taken on 30 August 2009, 18:42 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+      "collected_on": "2026-12-01",
+      "bytes": 53937,
+      "sha1": "e03094921d93f9885c4434d080f04313b7a5d643",
+      "git_blob_sha": "35b3c7ff40af10b92534e1d43041ffb13752ce5c",
+      "source_sha1": "dce9b8ba140ea9aa0052b5fa3e06f19b2c43b828",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2009-09-01 13:59:17",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "LOL-bouquetin",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Taken with Canon EOS-1D Mark II|CeCILL|Self-published work|Photographs taken on 2009-08-30|Image macros with animals",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "<a href=\"https://en.wikipedia.org/wiki/Alpine_Ibex\" class=\"extiw\" title=\"en:Alpine Ibex\">Alpine Ibex</a>",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "Taken on 30 August 2009, 18:42 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Chamois_mp3h2280.jpg\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/8/87/Chamois_mp3h2280.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"2336\" height=\"3504\" class=\"mw-file-element\" data-file-width=\"2336\" data-file-height=\"3504\"></a></span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rama\" title=\"User:Rama\">Rama</a>",
+          "source": "commons-desc-page"
+        },
+        "Permission": {
+          "value": "You may select the license of your choice.",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 2.0 fr",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 2.0 fr",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-2.0-fr",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "lolbadger.jpg",
+      "title": "Lolbadger.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lolbadger.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Lolbadger.jpg/330px-Lolbadger.jpg",
+      "author": "derivative work: Majorly talk AmericanBadger.JPG : Jonathunder",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Lolbadger, for RfA votes.",
+      "created_on": "2008-07-13 19:52",
+      "collected_on": "2026-12-01",
+      "bytes": 37242,
+      "sha1": "142c1242852a55dcecbfb74a938afc8f75904cbb",
+      "git_blob_sha": "44b4bfb863a8bf6d6afd0a6fc6f2ea31692ff30c",
+      "source_sha1": "f953c36eff4b2df77868582fe16bca34fcda8731",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2008-07-13 19:54:26",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Lolbadger",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "GFDL|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|Self-published work|Uploaded with derivativeFX|Image macros with animals",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Lolbadger, for RfA votes.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2008-07-13 19:52",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:AmericanBadger.JPG\" title=\"File:AmericanBadger.JPG\">AmericanBadger.JPG</a></li></ul>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<ul><li>derivative work: <b><a href=\"//commons.wikimedia.org/wiki/User:Majorly\" class=\"mw-redirect\" title=\"User:Majorly\"><span style=\"font-family:verdana; color:#B05427\">Majorly</span></a></b> <sup><i><a href=\"//commons.wikimedia.org/wiki/User_talk:Majorly\" title=\"User talk:Majorly\"><span style=\"color:black\">talk</span></a></i></sup></li>\n<li><a href=\"//commons.wikimedia.org/wiki/File:AmericanBadger.JPG\" title=\"File:AmericanBadger.JPG\">AmericanBadger.JPG</a>: <a href=\"//commons.wikimedia.org/wiki/User:Jonathunder\" title=\"User:Jonathunder\">Jonathunder</a></li></ul>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "lolbuffalos.jpg",
+      "title": "Lolbuffalos.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lolbuffalos.JPG",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Lolbuffalos.JPG/1280px-Lolbuffalos.JPG",
+      "author": "myself ( User:Moe Epsilon ), and other image authors contributions, as stated above.",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "description": "Lolbuffalos",
+      "created_on": "2008-02-24",
+      "collected_on": "2026-12-01",
+      "bytes": 361419,
+      "sha1": "bd3391fdf202dcb94289cf21b90baba9122e6c23",
+      "git_blob_sha": "af10c3a9d427576c3ac7fcdcadade4f508f38302",
+      "source_sha1": "1ae81918ce013431ef0d7aa46eb288c5ef5fad51",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2008-03-24 15:19:34",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Lolbuffalos",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Taken with Canon PowerShot G2|Image macros with animals|Water buffaloes in art in the United States",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Lolbuffalos",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2008-02-24",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<ul class=\"gallery mw-gallery-nolines\">\n\t\t<li class=\"gallerybox\" style=\"width: 125px\">\n\t\t\t<div class=\"thumb\" style=\"width: 120px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Texas_Tech_Red_Raiders_baseball_cap.jpg\" class=\"mw-file-description\" title=\"Texas Tech Red Raiders baseball cap.jpg\"><img alt=\"Texas Tech Red Raiders baseball cap.jpg\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Texas_Tech_Red_Raiders_baseball_cap.jpg/120px-Texas_Tech_Red_Raiders_baseball_cap.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"120\" height=\"108\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/2/23/Texas_Tech_Red_Raiders_baseball_cap.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled 2x\" data-file-width=\"222\" data-file-height=\"200\"></a></span></div>\n\t\t\t<div class=\"gallerytext\"><div class=\"center\"><a href=\"//commons.wikimedia.org/wiki/File:Texas_Tech_Red_Raiders_baseball_cap.jpg\" title=\"File:Texas Tech Red Raiders baseball cap.jpg\">Texas Tech Red Raiders baseball cap.jpg</a></div></div>\n\t\t</li>\n\t\t<li class=\"gallerybox\" style=\"width: 125px\">\n\t\t\t<div class=\"thumb\" style=\"width: 120px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:2003_girls_water_buffalo.JPG\" class=\"mw-file-description\" title=\"2003 girls water buffalo.JPG\"><img alt=\"2003 girls water buffalo.JPG\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2003_girls_water_buffalo.JPG/120px-2003_girls_water_buffalo.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"120\" height=\"90\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2003_girls_water_buffalo.JPG/250px-2003_girls_water_buffalo.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"2272\" data-file-height=\"1704\"></a></span></div>\n\t\t\t<div class=\"gallerytext\"><div class=\"center\"><a href=\"//commons.wikimedia.org/wiki/File:2003_girls_water_buffalo.JPG\" title=\"File:2003 girls water buffalo.JPG\">2003 girls water buffalo.JPG</a></div></div>\n\t\t</li>\n\t\t<li class=\"gallerybox\" style=\"width: 125px\">\n\t\t\t<div class=\"thumb\" style=\"width: 120px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Duffs_chicken_wings.jpg\" class=\"mw-file-description\" title=\"Duffs chicken wings.jpg\"><img alt=\"Duffs chicken wings.jpg\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Duffs_chicken_wings.jpg/120px-Duffs_chicken_wings.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"120\" height=\"90\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Duffs_chicken_wings.jpg/250px-Duffs_chicken_wings.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"2592\" data-file-height=\"1944\"></a></span></div>\n\t\t\t<div class=\"gallerytext\"><div class=\"center\"><a href=\"//commons.wikimedia.org/wiki/File:Duffs_chicken_wings.jpg\" title=\"File:Duffs chicken wings.jpg\">Duffs chicken wings.jpg</a></div></div>\n\t\t</li>\n</ul>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "myself (<a href=\"//commons.wikimedia.org/wiki/User:Moe_Epsilon\" title=\"User:Moe Epsilon\">User:Moe Epsilon</a>), and other image authors contributions, as stated above.",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 2.5",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 2.5",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/2.5",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-2.5",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "lolchicken.jpg",
+      "title": "Lolchicken.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lolchicken.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lolchicken.jpg/330px-Lolchicken.jpg",
+      "author": "Amity Beane",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Created with &lt;a href=\" http://wigflip.com/roflbot/ \"&gt;roflbot&lt;/a&gt;",
+      "created_on": "2008-05-07 11:52:50",
+      "collected_on": "2026-12-01",
+      "bytes": 22150,
+      "sha1": "23aa8af08199c8a089c6df9791cbfdd2d22c0edc",
+      "git_blob_sha": "fd7ded8f2250f5974082ab54eabcc4281f70fe6e",
+      "source_sha1": "000f0292366c743c8d5cd9f2245e845c63948b45",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2023-09-29 16:20:47",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Lolchicken",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Internet slang|Items with VRTS permission confirmed|Image macros with animals",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Created with &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"http://wigflip.com/roflbot/\">http://wigflip.com/roflbot/</a>\"&gt;roflbot&lt;/a&gt;",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2008-05-07 11:52:50",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "originally posted to <b><a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a></b> as <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/21768554@N03/2473567841\">lolchicken</a>; derivative of <span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Chicken.jpg\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/4/41/Chicken.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"600\" height=\"398\" class=\"mw-file-element\" data-file-width=\"600\" data-file-height=\"398\"></a></span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "Amity Beane",
+          "source": "commons-desc-page"
+        },
+        "Permission": {
+          "value": "<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=PermissionTicket 1%3Dhttps%3A%2F%2Fticket.wikimedia.org%2Fotrs%2Findex.pl%3FAction%3DAgentTicketZoom%26TicketNumber%3D2008092710024831 2%3D2008092710024831\"> </span>\n</p>\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice layouttemplate\" role=\"presentation\" style=\"margin:0.3em 0;width:100%;\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span title=\"VRT Wikimedia\"><img alt=\"VRT Wikimedia\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/120px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/250px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"935\" data-file-height=\"600\"></span></span></td><td class=\"mbox-text\">This work is <a href=\"https://freedomdefined.org/Definition\" class=\"extiw\" title=\"freedomdefined:Definition\">free</a> and may be used by anyone for any purpose. If you wish to <b><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">use this content</a></b>, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\n<p>The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been <strong style=\"color: var(--color-content-added, darkgreen);\">reviewed</strong> by a <a href=\"//commons.wikimedia.org/wiki/Template:PermissionTicket/Users\" title=\"Template:PermissionTicket/Users\">Volunteer Response Team (VRT) member</a> and stored in our <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team\" title=\"Commons:Volunteer Response Team\">permission archive</a>. The correspondence is available to trusted volunteers as <b><a href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2008092710024831\" class=\"extiw\" title=\"ticket:2008092710024831\">ticket #2008092710024831</a></b>.\n</p><p><small>If you have questions about the archived correspondence, please use the <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team/Noticeboard\" title=\"Commons:Volunteer Response Team/Noticeboard\">VRT noticeboard</a>.</small>\n<small>Ticket link: <a class=\"external free\" href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2008092710024831\">https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2008092710024831</a></small>\n<br><small>Find other files from the same ticket:</small> <span typeof=\"mw:File\"><a href=\"https://wcqs-beta.wmflabs.org/#%23defaultView%3AImageGrid%09%0ASELECT%20%3Fimage%20%20%20%7B%0A%20%20%3Ffile%20wdt%3AP6305%20%222008092710024831%22%20.%0A%20%20%3Ffile%20schema%3Aurl%20%3Fimage.%0A%7D%20%0A\" title=\"SDC query (SPARQL)\" rel=\"nofollow\"><img alt=\"SDC query (SPARQL)\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/20px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/40px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"688\"></a></span>\n</p>\n<span id=\"field-otrs\" title=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2008092710024831\"></span></td></tr></tbody></table>",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "lolfrog.png",
+      "title": "Lolfrog.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lolfrog.png",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lolfrog.png/330px-Lolfrog.png",
+      "author": "The Lord of the Allosaurs",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "A photo of my pet Dendrobates Azureus making a humorous pose, combined with a lolcat-like caption.",
+      "created_on": "2011-05-20",
+      "collected_on": "2026-12-01",
+      "bytes": 111388,
+      "sha1": "57552dbe273e4543050ea32dc8325ae7a3fa8265",
+      "git_blob_sha": "9eff6dcaf008fe34c9c4f6c75fc3c77de675e8c4",
+      "source_sha1": "69527bc2697c4bf54d01e4199d908a4bb060faaa",
+      "source_sha1_matched": false,
+      "changes": "Wikimedia-provided smaller image version; no added or changed captions; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2011-05-20 23:08:04",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Lolfrog",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Images with annotations|Self-published work|Image macros with animals",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "A photo of my pet Dendrobates Azureus making a humorous pose, combined with a lolcat-like caption.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2011-05-20",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:The_Lord_of_the_Allosaurs&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:The Lord of the Allosaurs (page does not exist)\">The Lord of the Allosaurs</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    {
+      "file": "o-rly.jpg",
+      "title": "O RLY.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:O_RLY.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/O_RLY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "SPUI",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:O_RLY.jpg#Licensing",
+      "description": "A public domain version of the \"O RLY?\" owl. Created from File:Northern Spotted owl.JPG ( [1] ).",
+      "collected_on": "2026-12-01",
+      "bytes": 51920,
+      "sha1": "656c0894c2da05bb2fe753a69466f9cf2a7ccc60",
+      "git_blob_sha": "622397a35e7518c2b68f5106d609ee562fbbfbad",
+      "source_sha1": "656c0894c2da05bb2fe753a69466f9cf2a7ccc60",
+      "source_sha1_matched": true,
+      "changes": "Original bytes unchanged; filename normalized",
+      "visually_inspected": true,
+      "source_metadata": {
+        "DateTime": {
+          "value": "2005-11-07 17:46:04",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "O RLY",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Owls in art|PD-user|Internet slang|User SPUI contributed public domain other images|Image macros with animals|Photographs with Comic Sans legend",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "A public domain version of the \"O RLY?\" owl. Created from <a href=\"//commons.wikimedia.org/wiki/File:Northern_Spotted_owl.JPG\" class=\"mw-redirect\" title=\"File:Northern Spotted owl.JPG\">File:Northern Spotted owl.JPG</a>\n(<a rel=\"nofollow\" class=\"external autonumber\" data-mw-original-href=\"http://images.fws.gov/default.cfm?fuseaction=records.display&amp;CFID=577127&amp;CFTOKEN=16100189&amp;id=33011430%2D9FA6%2D4783%2DA693FAE6B5BD5708\" href=\"https://images.fws.gov/default.cfm?fuseaction=records.display&amp;CFID=577127&amp;CFTOKEN=16100189&amp;id=33011430%2D9FA6%2D4783%2DA693FAE6B5BD5708\">[1]</a>).",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:SPUI~commonswiki\" title=\"User:SPUI~commonswiki\">SPUI</a>",
+          "source": "commons-desc-page"
+        },
+        "Permission": {
+          "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>This work has been released into the <b><a href=\"https://en.wikipedia.org/wiki/en:public_domain\" class=\"extiw\" title=\"w:en:public domain\">public domain</a></b> by its author, <b><span class=\"licensetpl_attr\"><a href=\"//commons.wikimedia.org/wiki/User:SPUI~commonswiki\" title=\"User:SPUI~commonswiki\">SPUI</a></span></b>. This applies worldwide.<br>\n<p><small>In some countries this may not be legally possible; if so:</small><br>\n<i><span class=\"licensetpl_attr\"><a href=\"//commons.wikimedia.org/wiki/User:SPUI~commonswiki\" title=\"User:SPUI~commonswiki\">SPUI</a></span> grants anyone the right to use this work <b>for any purpose</b>, without any conditions, unless such conditions are required by law.</i>\n</p>\n</td></tr></tbody></table>",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
     }
-  ]
+  ],
+  "updated_on": "2026-12-01"
 }
